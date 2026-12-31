@@ -47,3 +47,13 @@ age,income,bought
 
 ## Compact colorful layout
 The GUI uses a more compact layout so the full ranked list (up to 12 pipeline combinations) can fit in the results area at the default window size on typical desktop displays. The window remains resizable; very small window sizes may require scrolling.
+## Project Output
+
+### Output 1
+![Output 1](WhatsApp%20Image%202026-12-27%20at%207.56.04%20PM.jpeg)
+
+### Output 2
+![Output 2](WhatsApp%20Image%202026-12-27%20at%207.56.30%20PM.jpeg)
+
+### Output 3
+![Output 3](WhatsApp%20Image%202026-12-27%20at%207.56.56%20PM.jpeg)
