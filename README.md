@@ -57,3 +57,18 @@ The GUI uses a more compact layout so the full ranked list (up to 12 pipeline co
 
 ### Output 3
 ![Output 3](WhatsApp%20Image%202026-12-27%20at%207.56.56%20PM.jpeg)
+
+---
+
+## Project Information
+
+**Project Name:** AutoML Pipeline Optimizer Using Monte Carlo Tree Search and Heaps
+
+**Project Type:** Java GUI-Based Project
+
+**Subject:** Data Structures and Algorithms (DSA)
+
+## Author
+Saira Gul
+⭐ Thank you for visiting my project!
+
